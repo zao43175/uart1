@@ -25,7 +25,7 @@ int main(void)
     init();
 
     while (1) {
-        if (milis() - time > 111 ) {
+        if (milis() - time > 333 ) {
             REVERSE(LED); 
             time = milis();
             //printf("%ld\n", time);
